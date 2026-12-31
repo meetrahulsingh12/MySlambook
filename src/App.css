@@ -1309,6 +1309,36 @@ body {
 }
 
 @media (max-width: 740px) {
+
+  .top-nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .nav-left-group {
+    display: contents;
+  }
+
+  .nav-left-group > .nav-pill:first-child {
+    order: 1;
+  }
+
+  .logout-right {
+    order: 2;
+    margin-left: 0;
+  }
+
+  .nav-left-group > .nav-pill:not(:first-child) {
+    order: 3;
+    flex: 1 1 auto;
+    justify-content: center;
+    padding: 9px 12px;
+    font-size: 13px;
+  }
+  
   .mini-chibi {
     width: 90px;
     opacity: 0.65;
